@@ -1,0 +1,38 @@
+{
+  "config": {
+    "flow_title": "Sabiana {address}",
+    "step": {
+      "user": {
+        "title": "Choose a Sabiana unit",
+        "data": { "address": "Unit" }
+      },
+      "pair": {
+        "title": "Pair Sabiana unit {address}",
+        "description": "Give the unit a name. To pair: put the unit in pairing mode with the buttons on its panel (the same steps the Sabiana BLE app asks for), then press Submit within the pairing time. If you already know the 10-byte unit key, paste it as 20 hex digits instead; then no pairing mode is needed.",
+        "data": { "name": "Name", "key": "Unit key (optional, 20 hex digits)" }
+      }
+    },
+    "error": {
+      "cannot_connect": "No connectable Bluetooth adapter or proxy reached the unit. Check that a Bluetooth proxy with active connections is near the unit.",
+      "pairing_failed": "The unit did not give a valid key. Is it in pairing mode? Is the key right?",
+      "invalid_key": "The key must be 20 hex digits."
+    },
+    "abort": {
+      "already_configured": "This unit is already set up.",
+      "no_devices_found": "No Sabiana unit found over Bluetooth."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "alarm": { "name": "Alarm" },
+      "demand": { "name": "Thermostat demand" }
+    },
+    "sensor": {
+      "room_temperature": { "name": "Room temperature" }
+    },
+    "switch": {
+      "night_mode": { "name": "Night mode" },
+      "weekly_timer": { "name": "Weekly timer" }
+    }
+  }
+}

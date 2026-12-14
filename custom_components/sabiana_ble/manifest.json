@@ -1,0 +1,20 @@
+{
+  "domain": "sabiana_ble",
+  "name": "Sabiana BLE",
+  "bluetooth": [
+    { "local_name": "SVEV", "connectable": true },
+    { "local_name": "SVET", "connectable": true },
+    { "local_name": "SVBT", "connectable": true },
+    { "local_name": "SVBA", "connectable": true }
+  ],
+  "codeowners": ["@bytestorm"],
+  "config_flow": true,
+  "connectivity": ["bluetooth"],
+  "dependencies": ["bluetooth_adapters"],
+  "documentation": "https://github.com/bytestorm/sabiana_ble",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/bytestorm/sabiana_ble/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
